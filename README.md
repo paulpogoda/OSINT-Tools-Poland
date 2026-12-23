@@ -53,6 +53,7 @@ Based on 9wind's [OSINT-Poland](https://github.com/9wind/OSINT-Poland)
 - [GoWork | Opinions about employers](https://www.gowork.pl/opinie)
 - [Panorama Firm | Company/services Search](https://panoramafirm.pl/)
 - [Information on Companies, Foundations and Associations](https://rejestr.io/)
+- [Compabase | Company profiles](https://compabase.com/). Register data, financial statements, ownership links, public tenders and insolvency notices. Available in English
 - [KRS search engine](https://www.imsig.pl/szukaj)
 - [KRZ - National Register of Debtors](https://krz.ms.gov.pl/#!/application/KRZPortalPUB/1.4/KrzPortalPubGui.StronaGlowna?params=JTdCJTdE&seq=0)
 - [CEIDG - Database of entrepreneurs](https://aplikacja.ceidg.gov.pl/ceidg/ceidg.public.ui/search.aspx)
